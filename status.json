@@ -1,0 +1,12 @@
+{
+  "programs": {
+    "elbasha-remote-usb-technician": {
+      "enabled": true,
+      "message_ar": ""
+    },
+    "elbasha-remote-usb-customer": {
+      "enabled": true,
+      "message_ar": ""
+    }
+  }
+}
